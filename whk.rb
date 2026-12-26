@@ -6,26 +6,26 @@
 class Whk < Formula
   desc "CLI for webhooks.cc: capture, inspect, forward and replay webhooks and email"
   homepage "https://webhooks.cc"
-  version "1.23.0"
+  version "1.24.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/kroqdotdev/webhooks-cc/releases/download/v1.23.0/whk-v1.23.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6df74f11781cdb7470644d49296b67eeb0a919159aa9577d3801a2cb50d80eb1"
+      url "https://github.com/kroqdotdev/webhooks-cc/releases/download/v1.24.0/whk-v1.24.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e1a0b1d13d70dfbe1849fe8bed4bdaf7c30ea293581a74dec7dca859d347e671"
     else
-      url "https://github.com/kroqdotdev/webhooks-cc/releases/download/v1.23.0/whk-v1.23.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fd53a1f72c62401edd7fee2f62b6215f62819feb87c0e87a7bc6b6f8d0e141cd"
+      url "https://github.com/kroqdotdev/webhooks-cc/releases/download/v1.24.0/whk-v1.24.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4f0eca41f9692dff5a8963028873c28fe6c5fdc09b60836a0123e9a6894e87c9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kroqdotdev/webhooks-cc/releases/download/v1.23.0/whk-v1.23.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9a794013667a23b0f0f55ed364e3a540893291861f5f7cced32dffdaf8760ae3"
+      url "https://github.com/kroqdotdev/webhooks-cc/releases/download/v1.24.0/whk-v1.24.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "53ad593de6b6211b1aff16959b3c19908d2523b6f0e9e17c2cdbd9296d817827"
     elsif Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kroqdotdev/webhooks-cc/releases/download/v1.23.0/whk-v1.23.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "19b8a39580c56879045c430a24caea3ee3e97ef008a32d9bbe55f15c2d9950d5"
+      url "https://github.com/kroqdotdev/webhooks-cc/releases/download/v1.24.0/whk-v1.24.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "da03b4fd24245747533108afc3be584426688bc3cecd4c31d44820da88026ac3"
     else
       odie "whk has builds for 64-bit Intel and ARM Linux only; see https://webhooks.cc/installation"
     end
